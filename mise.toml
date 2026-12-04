@@ -6,7 +6,7 @@ bun = "latest"
 
 # Package managers
 cargo = "latest"
-go-task = "latest"
+just = "latest"
 
 # Formatting & Linting
 shfmt = "latest"
@@ -29,7 +29,6 @@ gnu-grep = "latest"
 
 # Tasks
 [tasks.task]
-run = "go-task"
 
 [tasks.build]
 run = "cargo build --release"
